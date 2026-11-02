@@ -19,22 +19,22 @@ public class CarRentalSystemDemo {
         LocalDate startDate = LocalDate.now();
         LocalDate endDate = startDate.plusDays(3);
         List<Car> availableCars = carRentalSystem.searchCars("Toyota", "Camry", startDate, endDate);
-        if (!availableCars.isEmpty()) {
-            Car selectedCar = availableCars.getFirst();
-            Reservation reservation = carRentalSystem.makeReservation(customer1, selectedCar, startDate, endDate);
-            if (reservation != null) {
-                boolean paymentSuccess = carRentalSystem.processPayment(reservation);
-                if (paymentSuccess) {
-                    System.out.println("Reservation successful. Reservation ID: " + reservation.getReservationId());
-                } else {
-                    System.out.println("Payment failed. Reservation canceled.");
-                    carRentalSystem.cancelReservation(reservation.getReservationId());
-                }
-            } else {
-                System.out.println("Selected car is not available for the given dates.");
-            }
-        } else {
-            System.out.println("No available cars found for the given criteria.");
-        }
+//        if (!availableCars.isEmpty()) {
+//            Car selectedCar = availableCars.getFirst();
+//            Reservation reservation = carRentalSystem.makeReservation(customer1, selectedCar, startDate, endDate);
+//            if (reservation != null) {
+//                boolean paymentSuccess = carRentalSystem.processPayment(reservation);
+//                if (paymentSuccess) {
+//                    System.out.println("Reservation successful. Reservation ID: " + reservation.getReservationId());
+//                } else {
+//                    System.out.println("Payment failed. Reservation canceled.");
+//                    carRentalSystem.cancelReservation(reservation.getReservationId());
+//                }
+//            } else {
+//                System.out.println("Selected car is not available for the given dates.");
+//            }
+//        } else {
+//            System.out.println("No available cars found for the given criteria.");
+//        }
     }
 }

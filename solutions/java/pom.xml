@@ -2,14 +2,14 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>coffeevendingmachine</groupId>
-    <artifactId>coffeevendingmachine</artifactId>
+    <groupId>com.algomaster.lld</groupId>
+    <artifactId>lld-java-solutions</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
-    <name>Coffee Vending Machine</name>
+    <name>Low Level Design - Java Solutions</name>
     <properties>
-        <maven.compiler.source>1.8</maven.compiler.source>
-        <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.jupiter.version>5.10.2</junit.jupiter.version>
     </properties>
     <dependencies>
@@ -21,6 +21,11 @@
         </dependency>
     </dependencies>
     <build>
+        <!-- Java sources live directly under src/ (packages like atm, chessgame, ...),
+             not the Maven default src/main/java, so the source root must be set. -->
+        <sourceDirectory>src</sourceDirectory>
+        <!-- Tests live directly under test/ (e.g. coffeevendingmachine), not src/test/java. -->
+        <testSourceDirectory>test</testSourceDirectory>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

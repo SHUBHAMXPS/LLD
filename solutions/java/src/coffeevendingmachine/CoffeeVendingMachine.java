@@ -11,6 +11,7 @@ import coffeevendingmachine.state.VendingMachineState;
 import coffeevendingmachine.decorator.Coffee;
 
 import java.util.List;
+import java.util.Map;
 
 public class CoffeeVendingMachine {
     private static final CoffeeVendingMachine INSTANCE = new CoffeeVendingMachine();
@@ -64,7 +65,7 @@ public class CoffeeVendingMachine {
         this.moneyInserted = 0;
     }
 
-    public Map<String, Integer> showIngredientsMap() {
-        return ingredientStore.getAllIngredients();
-    }
+//    public Map<String, Integer> showIngredientsMap() {
+//        return ingredientStore.getAllIngredients();
+//    }
 }

@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public class AirlineManagementSystemDemo {
-    public static void run() {
+    public static void main(String[] args) {
         AirlineManagementSystem airlineManagementSystem = new AirlineManagementSystem();
 
         // Create passengers
