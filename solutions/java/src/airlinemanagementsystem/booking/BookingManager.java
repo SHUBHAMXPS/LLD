@@ -26,6 +26,9 @@ public class BookingManager {
 
     public Booking createBooking(Flight flight, Passenger passenger, Seat seat, double price) {
         String bookingNumber = UUID.randomUUID().toString();
+        if(!flight.isSeatAvailable(seat.getSeatNumber())){
+            throw new IllegalArgumentException("Invalid seat number");
+        }
         Booking booking = new Booking(flight, passenger, seat, price);
         synchronized (lock) {
             bookings.put(bookingNumber, booking);
