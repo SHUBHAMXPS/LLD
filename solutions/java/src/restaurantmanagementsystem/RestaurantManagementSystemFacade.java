@@ -107,4 +107,23 @@ public class RestaurantManagementSystemFacade {
 
         return new Bill(billComponent);
     }
+
+    public static void main(String[] args) {
+        RestaurantManagementSystemFacade system = RestaurantManagementSystemFacade.getInstance();
+
+        system.addTable(1, 4);
+        system.addWaiter("W1", "Alex");
+        system.addChef("C1", "Jordan");
+        system.addMenuItem("M1", "Margherita Pizza", 12.50);
+        system.addMenuItem("M2", "Lemonade", 3.00);
+
+        Order order = system.takeOrder(1, "W1", List.of("M1", "M2"));
+        System.out.println("Order " + order.getOrderId() + " placed for table " + order.getTableId());
+
+        system.markItemsAsReady(order.getOrderId());
+        system.serveOrder("W1", order.getOrderId());
+
+        Bill bill = system.generateBill(order.getOrderId());
+        bill.printBill();
+    }
 }

@@ -1,4 +1,4 @@
-package lrucache;
+package imp.lrucache;
 
 class Node<K, V> {
     K key;

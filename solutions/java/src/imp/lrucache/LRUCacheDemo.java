@@ -1,4 +1,4 @@
-package lrucache;
+package imp.lrucache;
 
 public class LRUCacheDemo {
     public static void run() {

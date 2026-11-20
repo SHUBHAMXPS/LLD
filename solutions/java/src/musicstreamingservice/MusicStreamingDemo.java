@@ -33,6 +33,7 @@ public class MusicStreamingDemo {
         system.registerUser(freeUser);
         system.registerUser(premiumUser);
 
+
         // --- Observer Pattern: User follows artist ---
         System.out.println("--- Observer Pattern Demo ---");
         premiumUser.followArtist(daftPunk);

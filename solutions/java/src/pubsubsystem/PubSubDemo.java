@@ -21,6 +21,7 @@ public class PubSubDemo {
         final String TECH_TOPIC = "TECH";
         final String WEATHER_TOPIC = "WEATHER";
 
+
         pubSubService.createTopic(SPORTS_TOPIC);
         pubSubService.createTopic(TECH_TOPIC);
         pubSubService.createTopic(WEATHER_TOPIC);

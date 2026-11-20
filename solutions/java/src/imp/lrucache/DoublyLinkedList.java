@@ -1,4 +1,4 @@
-package lrucache;
+package imp.lrucache;
 
 class DoublyLinkedList<K, V> {
     private final Node<K, V> head;
